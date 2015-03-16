@@ -2,6 +2,11 @@ Knowledge - is recorded and verified information about the practice of the objec
 
 ## Navigation
 
+
+[About Dashboard](https://github.com/katkim/dashboard/wiki/About-Dashboard) | [Project & Community](https://github.com/katkim/dashboard/wiki/Project-&-Community) | [Setup Guide](https://github.com/katkim/dashboard/wiki/Setup-Guide) | [Technical Documentation](https://github.com/katkim/dashboard/wiki/Technical-Documentation)
+------------ | ------------- | ------------- | ------------- 
+
+
 [Objectives of the project](https://github.com/Khorosheva/knowledgeNetwork/wiki/Objectives-of-the-project)|  [Development]
 (https://github.com/Khorosheva/knowledgeNetwork/wiki/Development) | [Documentation] (https://github.com/Khorosheva/knowledgeNetwork/wiki/Documentation) | [Contacts] (https://github.com/Khorosheva/knowledgeNetwork/wiki/Contacts)
 ------------ | ------------- | ------------- | ------------- 
