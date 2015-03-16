@@ -2,7 +2,7 @@ Knowledge - is recorded and verified information about the practice of the objec
 
 ## Navigation
 
-[Objectives of the project](https://github.com/Khorosheva/knowledgeNetwork/wiki/Objectives-of-the-project |[Development](https://github.com/Khorosheva/knowledgeNetwork/wiki/Development)
+[Objectives of the project](https://github.com/Khorosheva/knowledgeNetwork/wiki/Objectives-of-the-project) |[Development](https://github.com/Khorosheva/knowledgeNetwork/wiki/Development)
 | [Documentation](https://github.com/Khorosheva/knowledgeNetwork/wiki/Documentation)
 | [Contacts](https://github.com/Khorosheva/knowledgeNetwork/wiki/Contacts)
 ------------ | ------------- | ------------- | ------------- 
